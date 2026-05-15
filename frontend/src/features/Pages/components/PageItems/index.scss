@@ -1,0 +1,8 @@
+.page-items-container {
+    display: flex;
+    flex-direction: column;
+}
+
+.page-items-container>.section-container:only-child {
+    border-bottom: none;
+}

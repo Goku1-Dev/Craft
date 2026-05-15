@@ -1,0 +1,55 @@
+{
+    "name": "@venkatraman3103/craft",
+    "version": "1.0.06",
+    "main": "index.js",
+    "scripts": {
+        "test": "vitest run",
+        "dev": "nodemon --inspect --legacy-watch --watch src/ --ignore 'node_modules/**/*' --ignore '.git/**/*' ./src/index.js",
+        "db:migrate": "drizzle-kit migrate",
+        "db:generate": "drizzle-kit generate",
+        "db:drop": "drizzle-kit drop",
+        "db:push": "drizzle-kit push",
+        "db:studio": "drizzle-kit studio",
+        "db:seed": "node ./src/db/seed.js"
+    },
+    "type": "module",
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "description": "",
+    "dependencies": {
+        "commander": "^14.0.0",
+        "cors": "^2.8.5",
+        "dotenv": "^16.4.7",
+        "drizzle-kit": "^0.30.5",
+        "drizzle-orm": "^0.40.0",
+        "express": "^4.21.2",
+        "fs-extra": "^11.3.1",
+        "multer": "^2.0.1",
+        "pg": "^8.13.3",
+        "uuid": "^11.1.0"
+    },
+    "devDependencies": {
+        "@eslint/js": "^9.21.0",
+        "@types/cors": "^2.8.17",
+        "@types/express": "^5.0.0",
+        "@types/pg": "^8.11.11",
+        "@typescript-eslint/eslint-plugin": "^8.24.1",
+        "@typescript-eslint/parser": "^8.24.1",
+        "eslint": "^9.21.0",
+        "eslint_d": "^14.3.0",
+        "globals": "^16.0.0",
+        "msw": "^2.10.5",
+        "nodemon": "^3.1.9",
+        "prettier": "^3.5.3",
+        "tsconfig-paths": "^4.2.0",
+        "typescript-eslint": "^8.24.1",
+        "vitest": "^3.2.4"
+    },
+    "bin": {
+        "create-craft-app": "./cli.js"
+    },
+    "publishConfig": {
+        "access": "public"
+    }
+}
